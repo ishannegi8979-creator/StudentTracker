@@ -604,6 +604,7 @@ int main()
 
             case 9:
                 break;
+                printf(" Well this the end");
 
             default:
                 printf("Invalid input! Please enter 1 to 9.\n");
