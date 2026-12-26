@@ -607,7 +607,7 @@ int main()
                 printf(" Well this the end");
 
             default:
-                printf("Invalid input! Please enter 1 to 9.\n");
+                printf("Invalid input please enter 1 to 9.\n");
         }
     }
     while (choice != 9);
