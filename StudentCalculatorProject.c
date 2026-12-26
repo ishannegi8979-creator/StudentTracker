@@ -603,8 +603,9 @@ int main()
                 break;
 
             case 9:
+              printf(" Well that's the end");
                 break;
-                printf(" Well this the end");
+               
 
             default:
                 printf("Invalid input please enter 1 to 9.\n");
